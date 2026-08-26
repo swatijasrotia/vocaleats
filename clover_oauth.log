@@ -1,0 +1,124 @@
+2026-03-20 18:32:02,720 - INFO - Logging level set to: INFO
+2026-03-20 18:32:02,720 - INFO - Loading Clover OAuth configuration from environment variables...
+2026-03-20 18:32:02,720 - INFO - CLOVER_CLIENT_ID: *************
+2026-03-20 18:32:02,720 - INFO - CLOVER_CLIENT_SECRET: ************************************
+2026-03-20 18:32:02,720 - INFO - CLOVER_TOKEN_URL: https://api.clover.com/oauth/v2/token
+2026-03-20 18:32:02,720 - INFO - CLOVER_REFRESH_URL: https://api.clover.com/oauth/v2/refresh
+2026-03-20 18:32:02,727 - INFO - CORS configured for development - allowing localhost origins
+2026-03-20 18:32:03,745 - INFO - Supabase clients initialized successfully
+2026-03-20 18:32:03,752 - INFO - ============================================================
+2026-03-20 18:32:03,752 - INFO - STARTING CLOVER OAUTH API SERVER - DEVELOPMENT MODE
+2026-03-20 18:32:03,752 - INFO - Running in local development environment
+2026-03-20 18:32:03,752 - INFO - ============================================================
+2026-03-20 18:32:03,752 - INFO - Actual port being used: 5001
+2026-03-20 18:32:03,752 - INFO - Host binding: 0.0.0.0
+2026-03-20 18:32:03,752 - INFO - Server will start on: http://0.0.0.0:5001
+2026-03-20 18:32:03,755 - INFO - Public URL: https://voiceagent-production-252e.up.railway.app
+2026-03-20 18:32:03,755 - INFO - Exchange token endpoint: http://0.0.0.0:5001/exchange_token
+2026-03-20 18:32:03,755 - INFO - Health check endpoint: http://0.0.0.0:5001/health
+2026-03-20 18:32:03,755 - INFO - Logs endpoint: http://0.0.0.0:5001/logs
+2026-03-20 18:32:03,755 - INFO - Auth status endpoint: http://0.0.0.0:5001/api/clover/auth_status
+2026-03-20 18:32:03,755 - INFO - Menu endpoint: http://0.0.0.0:5001/api/clover/menu
+2026-03-20 18:32:03,755 - INFO - Modifier groups endpoint: http://0.0.0.0:5001/api/clover/modifier_groups
+2026-03-20 18:32:03,755 - INFO - Create order endpoint: http://0.0.0.0:5001/api/clover/orders
+2026-03-20 18:32:03,757 - INFO - Clover webhook endpoint: http://0.0.0.0:5001/webhooks/clover
+2026-03-20 18:32:03,757 - INFO - Note: All API endpoints now use OAuth tokens instead of environment variables
+2026-03-20 18:32:03,758 - INFO - Note: Merchant details are automatically fetched after token exchange
+2026-03-20 18:32:03,758 - INFO - Clover Client ID: F7Q2974KKAR6J
+2026-03-20 18:32:03,758 - INFO - Clover Token URL: https://api.clover.com/oauth/v2/token
+2026-03-20 18:32:03,758 - INFO - ============================================================
+2026-03-20 18:32:03,816 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.0.111:5001
+2026-03-20 18:32:03,816 - INFO - [33mPress CTRL+C to quit[0m
+2026-03-20 18:39:29,442 - INFO - [20260320_183929_441] ===== GETTING MENU =====
+2026-03-20 18:39:29,442 - INFO - [20260320_183929_441] Using provided merchant_id from request: Q30DW3NHP9AD1
+2026-03-20 18:39:29,442 - INFO - Fetching token for specific merchant_id: Q30DW3NHP9AD1
+2026-03-20 18:39:30,218 - INFO - HTTP Request: GET https://ynwnwctbuzkzoqslqakt.supabase.co/rest/v1/restaurants?select=merchant_id%2C%20access_token&merchant_id=eq.Q30DW3NHP9AD1 "HTTP/2 200 OK"
+2026-03-20 18:39:30,224 - INFO - Retrieved token for merchant_id: Q30DW3NHP9AD1
+2026-03-20 18:39:30,226 - INFO - [20260320_183929_441] Fetching menu from Clover API with merchant ID: Q30DW3NHP9AD1
+2026-03-20 18:39:30,328 - INFO - HTTP Request: GET https://ynwnwctbuzkzoqslqakt.supabase.co/rest/v1/restaurants?select=merchant_id%2C%20access_token%2C%20refresh_token%2C%20access_token_expiration%2C%20refresh_token_expiration%2C%20token_updated_at&merchant_id=eq.Q30DW3NHP9AD1 "HTTP/2 200 OK"
+2026-03-20 18:39:31,115 - INFO - [20260320_183929_441] Successfully fetched 100 items from Clover
+2026-03-20 18:39:31,115 - INFO - [20260320_183929_441] Fetching modifier groups...
+2026-03-20 18:39:31,199 - INFO - HTTP Request: GET https://ynwnwctbuzkzoqslqakt.supabase.co/rest/v1/restaurants?select=merchant_id%2C%20access_token%2C%20refresh_token%2C%20access_token_expiration%2C%20refresh_token_expiration%2C%20token_updated_at&merchant_id=eq.Q30DW3NHP9AD1 "HTTP/2 200 OK"
+2026-03-20 18:39:31,959 - INFO - HTTP Request: GET https://ynwnwctbuzkzoqslqakt.supabase.co/rest/v1/restaurants?select=merchant_id%2C%20access_token%2C%20refresh_token%2C%20access_token_expiration%2C%20refresh_token_expiration%2C%20token_updated_at&merchant_id=eq.Q30DW3NHP9AD1 "HTTP/2 200 OK"
+2026-03-20 18:39:32,729 - INFO - HTTP Request: GET https://ynwnwctbuzkzoqslqakt.supabase.co/rest/v1/restaurants?select=merchant_id%2C%20access_token%2C%20refresh_token%2C%20access_token_expiration%2C%20refresh_token_expiration%2C%20token_updated_at&merchant_id=eq.Q30DW3NHP9AD1 "HTTP/2 200 OK"
+2026-03-20 18:39:33,582 - INFO - HTTP Request: GET https://ynwnwctbuzkzoqslqakt.supabase.co/rest/v1/restaurants?select=merchant_id%2C%20access_token%2C%20refresh_token%2C%20access_token_expiration%2C%20refresh_token_expiration%2C%20token_updated_at&merchant_id=eq.Q30DW3NHP9AD1 "HTTP/2 200 OK"
+2026-03-20 18:39:34,393 - INFO - HTTP Request: GET https://ynwnwctbuzkzoqslqakt.supabase.co/rest/v1/restaurants?select=merchant_id%2C%20access_token%2C%20refresh_token%2C%20access_token_expiration%2C%20refresh_token_expiration%2C%20token_updated_at&merchant_id=eq.Q30DW3NHP9AD1 "HTTP/2 200 OK"
+2026-03-20 18:39:35,347 - INFO - HTTP Request: GET https://ynwnwctbuzkzoqslqakt.supabase.co/rest/v1/restaurants?select=merchant_id%2C%20access_token%2C%20refresh_token%2C%20access_token_expiration%2C%20refresh_token_expiration%2C%20token_updated_at&merchant_id=eq.Q30DW3NHP9AD1 "HTTP/2 200 OK"
+2026-03-20 18:39:36,133 - INFO - HTTP Request: GET https://ynwnwctbuzkzoqslqakt.supabase.co/rest/v1/restaurants?select=merchant_id%2C%20access_token%2C%20refresh_token%2C%20access_token_expiration%2C%20refresh_token_expiration%2C%20token_updated_at&merchant_id=eq.Q30DW3NHP9AD1 "HTTP/2 200 OK"
+2026-03-20 18:39:37,085 - INFO - HTTP Request: GET https://ynwnwctbuzkzoqslqakt.supabase.co/rest/v1/restaurants?select=merchant_id%2C%20access_token%2C%20refresh_token%2C%20access_token_expiration%2C%20refresh_token_expiration%2C%20token_updated_at&merchant_id=eq.Q30DW3NHP9AD1 "HTTP/2 200 OK"
+2026-03-20 18:39:37,825 - INFO - HTTP Request: GET https://ynwnwctbuzkzoqslqakt.supabase.co/rest/v1/restaurants?select=merchant_id%2C%20access_token%2C%20refresh_token%2C%20access_token_expiration%2C%20refresh_token_expiration%2C%20token_updated_at&merchant_id=eq.Q30DW3NHP9AD1 "HTTP/2 200 OK"
+2026-03-20 18:39:39,969 - INFO - HTTP Request: GET https://ynwnwctbuzkzoqslqakt.supabase.co/rest/v1/restaurants?select=merchant_id%2C%20access_token%2C%20refresh_token%2C%20access_token_expiration%2C%20refresh_token_expiration%2C%20token_updated_at&merchant_id=eq.Q30DW3NHP9AD1 "HTTP/2 200 OK"
+2026-03-20 18:39:40,734 - INFO - HTTP Request: GET https://ynwnwctbuzkzoqslqakt.supabase.co/rest/v1/restaurants?select=merchant_id%2C%20access_token%2C%20refresh_token%2C%20access_token_expiration%2C%20refresh_token_expiration%2C%20token_updated_at&merchant_id=eq.Q30DW3NHP9AD1 "HTTP/2 200 OK"
+2026-03-20 18:39:41,563 - INFO - HTTP Request: GET https://ynwnwctbuzkzoqslqakt.supabase.co/rest/v1/restaurants?select=merchant_id%2C%20access_token%2C%20refresh_token%2C%20access_token_expiration%2C%20refresh_token_expiration%2C%20token_updated_at&merchant_id=eq.Q30DW3NHP9AD1 "HTTP/2 200 OK"
+2026-03-20 18:39:42,405 - INFO - HTTP Request: GET https://ynwnwctbuzkzoqslqakt.supabase.co/rest/v1/restaurants?select=merchant_id%2C%20access_token%2C%20refresh_token%2C%20access_token_expiration%2C%20refresh_token_expiration%2C%20token_updated_at&merchant_id=eq.Q30DW3NHP9AD1 "HTTP/2 200 OK"
+2026-03-20 18:39:43,207 - INFO - HTTP Request: GET https://ynwnwctbuzkzoqslqakt.supabase.co/rest/v1/restaurants?select=merchant_id%2C%20access_token%2C%20refresh_token%2C%20access_token_expiration%2C%20refresh_token_expiration%2C%20token_updated_at&merchant_id=eq.Q30DW3NHP9AD1 "HTTP/2 200 OK"
+2026-03-20 18:39:44,180 - INFO - HTTP Request: GET https://ynwnwctbuzkzoqslqakt.supabase.co/rest/v1/restaurants?select=merchant_id%2C%20access_token%2C%20refresh_token%2C%20access_token_expiration%2C%20refresh_token_expiration%2C%20token_updated_at&merchant_id=eq.Q30DW3NHP9AD1 "HTTP/2 200 OK"
+2026-03-20 18:39:44,943 - INFO - HTTP Request: GET https://ynwnwctbuzkzoqslqakt.supabase.co/rest/v1/restaurants?select=merchant_id%2C%20access_token%2C%20refresh_token%2C%20access_token_expiration%2C%20refresh_token_expiration%2C%20token_updated_at&merchant_id=eq.Q30DW3NHP9AD1 "HTTP/2 200 OK"
+2026-03-20 18:39:45,684 - INFO - HTTP Request: GET https://ynwnwctbuzkzoqslqakt.supabase.co/rest/v1/restaurants?select=merchant_id%2C%20access_token%2C%20refresh_token%2C%20access_token_expiration%2C%20refresh_token_expiration%2C%20token_updated_at&merchant_id=eq.Q30DW3NHP9AD1 "HTTP/2 200 OK"
+2026-03-20 18:39:46,431 - INFO - HTTP Request: GET https://ynwnwctbuzkzoqslqakt.supabase.co/rest/v1/restaurants?select=merchant_id%2C%20access_token%2C%20refresh_token%2C%20access_token_expiration%2C%20refresh_token_expiration%2C%20token_updated_at&merchant_id=eq.Q30DW3NHP9AD1 "HTTP/2 200 OK"
+2026-03-20 18:39:47,201 - INFO - HTTP Request: GET https://ynwnwctbuzkzoqslqakt.supabase.co/rest/v1/restaurants?select=merchant_id%2C%20access_token%2C%20refresh_token%2C%20access_token_expiration%2C%20refresh_token_expiration%2C%20token_updated_at&merchant_id=eq.Q30DW3NHP9AD1 "HTTP/2 200 OK"
+2026-03-20 18:39:48,196 - INFO - HTTP Request: GET https://ynwnwctbuzkzoqslqakt.supabase.co/rest/v1/restaurants?select=merchant_id%2C%20access_token%2C%20refresh_token%2C%20access_token_expiration%2C%20refresh_token_expiration%2C%20token_updated_at&merchant_id=eq.Q30DW3NHP9AD1 "HTTP/2 200 OK"
+2026-03-20 18:39:49,015 - INFO - HTTP Request: GET https://ynwnwctbuzkzoqslqakt.supabase.co/rest/v1/restaurants?select=merchant_id%2C%20access_token%2C%20refresh_token%2C%20access_token_expiration%2C%20refresh_token_expiration%2C%20token_updated_at&merchant_id=eq.Q30DW3NHP9AD1 "HTTP/2 200 OK"
+2026-03-20 18:39:49,767 - INFO - HTTP Request: GET https://ynwnwctbuzkzoqslqakt.supabase.co/rest/v1/restaurants?select=merchant_id%2C%20access_token%2C%20refresh_token%2C%20access_token_expiration%2C%20refresh_token_expiration%2C%20token_updated_at&merchant_id=eq.Q30DW3NHP9AD1 "HTTP/2 200 OK"
+2026-03-20 18:39:50,509 - INFO - [20260320_183929_441] Successfully fetched 21 modifier groups
+2026-03-20 18:39:50,510 - INFO - [20260320_183929_441] ===== MENU FETCHED SUCCESSFULLY =====
+2026-03-20 18:39:50,516 - INFO - 127.0.0.1 - - [20/Mar/2026 18:39:50] "GET /api/clover/menu?structured=true&merchant_id=Q30DW3NHP9AD1 HTTP/1.1" 200 -
+2026-03-20 18:40:26,643 - INFO - [20260320_184026_643] ===== GETTING TAX RATES =====
+2026-03-20 18:40:26,644 - INFO - [20260320_184026_643] Using provided merchant_id from request: Q30DW3NHP9AD1
+2026-03-20 18:40:26,644 - INFO - Fetching token for specific merchant_id: Q30DW3NHP9AD1
+2026-03-20 18:40:26,900 - INFO - HTTP Request: GET https://ynwnwctbuzkzoqslqakt.supabase.co/rest/v1/restaurants?select=merchant_id%2C%20access_token&merchant_id=eq.Q30DW3NHP9AD1 "HTTP/2 200 OK"
+2026-03-20 18:40:26,905 - INFO - Retrieved token for merchant_id: Q30DW3NHP9AD1
+2026-03-20 18:40:26,905 - INFO - [20260320_184026_643] Fetching tax rates for merchant: Q30DW3NHP9AD1
+2026-03-20 18:40:26,976 - INFO - HTTP Request: GET https://ynwnwctbuzkzoqslqakt.supabase.co/rest/v1/restaurants?select=merchant_id%2C%20access_token%2C%20refresh_token%2C%20access_token_expiration%2C%20refresh_token_expiration%2C%20token_updated_at&merchant_id=eq.Q30DW3NHP9AD1 "HTTP/2 200 OK"
+2026-03-20 18:40:27,609 - INFO - [20260320_184026_643] Default tax rate: 5.0% (GST)
+2026-03-20 18:40:27,609 - INFO - [20260320_184026_643] Successfully fetched 3 tax rates
+2026-03-20 18:40:27,610 - INFO - [20260320_184026_643] ===== TAX RATES FETCHED SUCCESSFULLY =====
+2026-03-20 18:40:27,613 - INFO - 127.0.0.1 - - [20/Mar/2026 18:40:27] "GET /api/clover/tax_rates?merchant_id=Q30DW3NHP9AD1 HTTP/1.1" 200 -
+2026-03-20 18:40:47,495 - INFO - [20260320_184047_495] ===== CREATING ORDER =====
+2026-03-20 18:40:47,495 - INFO - [20260320_184047_495] Using provided merchant_id from request: Q30DW3NHP9AD1
+2026-03-20 18:40:47,496 - INFO - Fetching token for specific merchant_id: Q30DW3NHP9AD1
+2026-03-20 18:40:47,660 - INFO - HTTP Request: GET https://ynwnwctbuzkzoqslqakt.supabase.co/rest/v1/restaurants?select=merchant_id%2C%20access_token&merchant_id=eq.Q30DW3NHP9AD1 "HTTP/2 200 OK"
+2026-03-20 18:40:47,664 - INFO - Retrieved token for merchant_id: Q30DW3NHP9AD1
+2026-03-20 18:40:47,665 - INFO - [20260320_184047_495] Creating order for customer: BlaBla
+2026-03-20 18:40:47,665 - INFO - [20260320_184047_495] Order items count: 1
+2026-03-20 18:40:47,665 - INFO - [20260320_184047_495] Sending order to Clover API...
+2026-03-20 18:40:48,578 - INFO - [20260320_184047_495] Order created successfully: {'href': 'https://www.clover.com/v3/merchants/Q30DW3NHP9AD1/orders/6H68EFG4SX5WJ', 'id': '6H68EFG4SX5WJ', 'currency': 'cad', 'employee': {'href': 'https://www.clover.com/v3/merchants/Q30DW3NHP9AD1/employees/WV3EZ7103EX92', 'id': 'WV3EZ7103EX92', 'name': 'vocaleats', 'role': 'ADMIN', 'orders': {'href': 'https://www.clover.com/v3/merchants/Q30DW3NHP9AD1/employees/WV3EZ7103EX92/orders'}}, 'total': 683, 'note': 'Order via Voice Assistant', 'taxRemoved': False, 'isVat': False, 'state': 'OPEN', 'manualTransaction': False, 'groupLineItems': False, 'testMode': False, 'createdTime': 1774046448000, 'clientCreatedTime': 1774046448000, 'modifiedTime': 1774046448000, 'lineItems': {'elements': [{'id': '5R8Z5N3VPPQAT', 'orderRef': {'id': '6H68EFG4SX5WJ'}, 'item': {'id': '709T8MTGEC6Z4'}, 'name': 'Almond Croissant', 'price': 650, 'printed': False, 'createdTime': 1774046448000, 'orderClientCreatedTime': 1774046448000, 'exchanged': False, 'refunded': False, 'isRevenue': True, 'taxRates': {'elements': [{'id': 'XFZW8TC6Y6TXC', 'lineItemRef': {'id': '5R8Z5N3VPPQAT'}, 'name': 'GST', 'rate': 500000, 'isDefault': True}]}, 'isOrderFee': False}]}}
+2026-03-20 18:40:48,578 - INFO - [20260320_184047_495] ===== ORDER CREATED SUCCESSFULLY =====
+2026-03-20 18:40:48,582 - INFO - 127.0.0.1 - - [20/Mar/2026 18:40:48] "POST /api/clover/orders HTTP/1.1" 200 -
+2026-08-23 22:52:39,937 - INFO - Logging level set to: INFO
+2026-08-23 22:52:39,939 - INFO - Loading Clover OAuth configuration from environment variables...
+2026-08-23 22:52:39,939 - INFO - CLOVER_CLIENT_ID: *************
+2026-08-23 22:52:39,939 - INFO - CLOVER_CLIENT_SECRET: ************************************
+2026-08-23 22:52:39,939 - INFO - CLOVER_TOKEN_URL: https://api.clover.com/oauth/v2/token
+2026-08-23 22:52:39,939 - INFO - CLOVER_REFRESH_URL: https://api.clover.com/oauth/v2/refresh
+2026-08-23 22:52:39,941 - INFO - CORS configured for development - allowing localhost origins
+2026-08-23 22:52:40,515 - INFO - Supabase clients initialized successfully
+2026-08-23 22:52:40,519 - INFO - ============================================================
+2026-08-23 22:52:40,519 - INFO - STARTING CLOVER OAUTH API SERVER - DEVELOPMENT MODE
+2026-08-23 22:52:40,519 - INFO - Running in local development environment
+2026-08-23 22:52:40,519 - INFO - ============================================================
+2026-08-23 22:52:40,520 - INFO - Actual port being used: 5001
+2026-08-23 22:52:40,520 - INFO - Host binding: 0.0.0.0
+2026-08-23 22:52:40,520 - INFO - Server will start on: http://0.0.0.0:5001
+2026-08-23 22:52:40,520 - INFO - Public URL: https://voiceagent-production-252e.up.railway.app
+2026-08-23 22:52:40,520 - INFO - Exchange token endpoint: http://0.0.0.0:5001/exchange_token
+2026-08-23 22:52:40,520 - INFO - Health check endpoint: http://0.0.0.0:5001/health
+2026-08-23 22:52:40,520 - INFO - Logs endpoint: http://0.0.0.0:5001/logs
+2026-08-23 22:52:40,521 - INFO - Auth status endpoint: http://0.0.0.0:5001/api/clover/auth_status
+2026-08-23 22:52:40,521 - INFO - Menu endpoint: http://0.0.0.0:5001/api/clover/menu
+2026-08-23 22:52:40,521 - INFO - Modifier groups endpoint: http://0.0.0.0:5001/api/clover/modifier_groups
+2026-08-23 22:52:40,521 - INFO - Create order endpoint: http://0.0.0.0:5001/api/clover/orders
+2026-08-23 22:52:40,521 - INFO - Clover webhook endpoint: http://0.0.0.0:5001/webhooks/clover
+2026-08-23 22:52:40,521 - INFO - Note: All API endpoints now use OAuth tokens instead of environment variables
+2026-08-23 22:52:40,521 - INFO - Note: Merchant details are automatically fetched after token exchange
+2026-08-23 22:52:40,521 - INFO - Clover Client ID: F7Q2974KKAR6J
+2026-08-23 22:52:40,521 - INFO - Clover Token URL: https://api.clover.com/oauth/v2/token
+2026-08-23 22:52:40,521 - INFO - ============================================================
+2026-08-23 22:52:40,578 - INFO - [31m[1mWARNING: This is a development server. Do not use it in a production deployment. Use a production WSGI server instead.[0m
+ * Running on all addresses (0.0.0.0)
+ * Running on http://127.0.0.1:5001
+ * Running on http://192.168.0.111:5001
+2026-08-23 22:52:40,578 - INFO - [33mPress CTRL+C to quit[0m
